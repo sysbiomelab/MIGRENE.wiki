@@ -12,7 +12,7 @@ Before starting, make sure you have the following:
 1. Clone or download the MIGRENE Toolbox repository ([here](https://github.com/sysbiomelab/MIGRENE/blob/master/README.md?plain=1#L5)).
 2. Add the MIGRENE Toolbox directory to your MATLAB path ([here](https://github.com/sysbiomelab/MIGRENE/blob/master/README.md?plain=1#L5)).
 
-### Usage
+## Usage
 
 The tutorial is divided into several sections:
 
