@@ -44,14 +44,14 @@ initCobraToolbox()
 3. **Loading Reference Model**: Load the microbiomeGEM model as a reference GEM.
 
 ```matlab
-load(MODEL)
+load(MODEL) % load microbiomeGEM as a reference model
 ```
 
 4. **Constraining the Model**: Constrain the model based on different dietary inputs.
 
-you can constrain the model before generating your bacterial GEMs for example here, the reference model is constraned based on the high fiber animal based model.
+You can constrain the model before generating your bacterial GEMs. for example here, the reference model is constrained based on the high Fibre omnivore.
 
-Five diets have been provided by the toolbox: 1:high Fibre Plant Based, 2:high Fibre omnivore, 3:high Protein Plant based, 4:high protein omnivore, 5:UK average. Set the number of the diet for constraining the model.
+Five diets have been provided by the toolbox: 1: high Fibre Plant Based, 2: high Fibre omnivore, 3: high Protein Plant based, 4: high protein omnivore, 5:UK average. Set the number of the diet for constraining the model.
 
 ```matlab
 dietNumber=2; % high Fibre omnivore
@@ -61,7 +61,7 @@ microbiomeGEM.lb(find(strcmp(microbiomeGEM.rxns, 'Ex_Acetate')))= -2.597426442;
 microbiomeGEM.lb(find(strcmp(microbiomeGEM.rxns, 'Ex_L-Lactate')))= -0.074862638;
 ```
 
-6. **Processing Species Gene Info**: gather gene level data for bacterial species in a structure.
+6. **Processing Species Gene Info**: gather gene-level data for bacterial species in a structure.
 
 ```matlab
 T = readtable(speciesGeneInfo);
