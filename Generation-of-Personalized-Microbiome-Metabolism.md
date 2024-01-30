@@ -130,7 +130,8 @@ coverageRSE shows the coverage of each pathway in the samples and pRSE shows the
 ### Generating community models.
 
 Define the number of top abundant bacteria for community modeling. Here we generate communities for top 10 bacteria in each sample.
- 
+
+```matlab
 top=10;
 thre=[];
 for i=1:size(abundance,2)
@@ -140,16 +141,20 @@ abundance(find(abundance(:,i) < thre(i,1)),i)=0;
 end
 boxplot(thre)
 median(thre)
+```
 
+Generate community models
+
+```matlab
 %specify the metabolite ID and exchange reaction for biomass (optional)
 biomass.EXrxn='Ex_Biomass';
 biomass.mets='cpd11416ee[lu]';
-% make a directory to save generated community models
+% Make a directory to save generated community models
 if ~exist([SAVEDIR filesep 'community'],'dir')
 mkdir([SAVEDIR filesep 'community']);
 end
 PathToSave=[SAVEDIR filesep 'community'];
-% in report, "one" next to sample name shows that community model has been
-% generated for the individuals in PathToSave directory
 [report]= MakeCommunity(modelList,PathToModels,abundance,sampleName,PathToSave,biomass);
 ```
+
+In report, "one" shows that a community model has been generated for the individual in PathToSave directory
