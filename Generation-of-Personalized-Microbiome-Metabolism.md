@@ -143,7 +143,7 @@ boxplot(thre)
 median(thre)
 ```
 
-Generate community models
+Generation of community models
 
 ```matlab
 %specify the metabolite ID and exchange reaction for biomass (optional)
